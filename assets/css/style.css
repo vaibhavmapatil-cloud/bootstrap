@@ -1,0 +1,43 @@
+
+
+.mainNavbar.navbar-default{
+	background-color:black;
+	border-color:black;
+}
+.mainNavbar .navbar-brand{
+	padding:1px 15px 15px 15px;
+}
+.mainNavbar .navbar-brand img{
+	height:49px;
+	width:190px;
+}
+.mainNavbar.navbar-default .navbar-nav>li>a{
+	color:white;
+	text-transform:uppercase;
+}
+
+.mainNavbar.navbar-default .navbar-nav>li>a:focus, 	
+.mainNavbar.navbar-default .navbar-nav>li>a:hover{	
+background-color:red;
+} 
+.mainNavbar.navbar-default .navbar-nav > .active > a,
+.mainNavbar.navbar-default .navbar-nav > .active > a:focus, 	
+.mainNavbar.navbar-default .navbar-nav > .active > a:hover{	 	      
+	color:white;
+	background-color:red;
+
+}
+  #homeSlider .item img{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+
+}
+
+
+ #homeSlider .carousel-inner{
+	 height:750px;
+ }
+ .item img{
+	height:100%;
+}
